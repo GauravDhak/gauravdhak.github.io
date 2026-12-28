@@ -59,3 +59,28 @@ main section{grid-template-columns:1fr;gap:1.25rem;padding-block:2.25rem}
 dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.8rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}a{transition:none}}
+
+body{display:flex;flex-direction:column;min-height:100vh}
+main{flex:1;background:var(--surface)}
+.top{background:var(--ink)}
+.top .brand,nav a:hover,nav a[aria-current]{color:#fff}
+nav a{color:#C9D1DD}
+.menu{color:#fff;border-color:#5A6675}
+.banner{background:var(--bg);border-bottom:1px solid var(--line);padding-block:2.5rem}
+.banner h1{font-size:2.4rem}
+.content{padding-block:3rem;max-width:58rem}
+.content h3{color:var(--ink);margin-top:.5rem}
+.home{display:grid;grid-template-columns:15rem 1fr;gap:3.5rem;align-items:start}
+aside{text-align:center;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--sand);padding:1.75rem 1.25rem}
+aside h1{font-size:1.5rem;margin-block:1rem .25rem}
+aside p{color:var(--muted)}
+.avatar{width:9rem;height:9rem;margin-inline:auto;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:var(--ink);color:var(--bg);font:600 2.5rem "Source Serif 4",serif}
+.home .headline{margin-top:0}
+.block{margin-top:2.5rem}
+.block h2{border-bottom:2px solid var(--line);padding-bottom:.4rem;margin-bottom:1rem}
+footer{background:var(--ink);color:#C9D1DD;border:0}
+footer a,footer .brand{color:#fff}
+.foot{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.foot .links{justify-content:flex-end;align-content:start}
+.copy{grid-column:1/-1;border-top:1px solid #3A4C68;padding-top:1rem;margin:0}
+@media(max-width:44rem){.home,.foot{grid-template-columns:1fr;gap:2rem}.foot .links{justify-content:flex-start}}
