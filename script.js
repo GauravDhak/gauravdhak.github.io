@@ -1,64 +1,57 @@
-/* =========================================
-   GAURAV G. DHAK — NAVIGATION
-========================================= */
 
-document.documentElement.classList.add("js");
+document.addEventListener("DOMContentLoaded", () => {
 
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.getElementById("primary-navigation");
+  const menuToggle = document.getElementById("menuToggle");
+  const navigation = document.getElementById("navigation");
+  const navLinks = document.querySelectorAll(".nav-link");
 
-function closeMenu() {
-  navigation.classList.remove("is-open");
+  // Mobile navigation
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("is-open");
 
-  menuButton.setAttribute("aria-expanded", "false");
-  menuButton.setAttribute("aria-label", "Open navigation menu");
-}
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
 
-function toggleMenu() {
-  const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+  // Close mobile navigation after selecting a section
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
 
-  if (isOpen) {
-    closeMenu();
-  } else {
-    navigation.classList.add("is-open");
+  // Close navigation when clicking outside
+  document.addEventListener("click", (event) => {
+    const clickedInsideMenu = navigation.contains(event.target);
+    const clickedToggle = menuToggle.contains(event.target);
 
-    menuButton.setAttribute("aria-expanded", "true");
-    menuButton.setAttribute("aria-label", "Close navigation menu");
-  }
-}
+    if (!clickedInsideMenu && !clickedToggle) {
+      navigation.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+    }
+  });
 
-menuButton.addEventListener("click", toggleMenu);
+  // Update active navigation link while scrolling
+  const sections = document.querySelectorAll("main section[id]");
 
-/* Close menu after selecting a navigation link */
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navLinks.forEach((link) => {
+            link.classList.toggle(
+              "active",
+              link.getAttribute("href") === `#${entry.target.id}`
+            );
+          });
+        }
+      });
+    },
+    {
+      rootMargin: "-25% 0px -65% 0px"
+    }
+  );
 
-navigation.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", closeMenu);
-});
+  sections.forEach((section) => observer.observe(section));
 
-/* Close menu using Escape */
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") {
-    closeMenu();
-    menuButton.focus();
-  }
-});
-
-/* Close menu when clicking outside */
-
-document.addEventListener("click", (event) => {
-  const clickedInsideMenu = navigation.contains(event.target);
-  const clickedButton = menuButton.contains(event.target);
-
-  if (!clickedInsideMenu && !clickedButton) {
-    closeMenu();
-  }
-});
-
-/* Close mobile menu when returning to desktop layout */
-
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 850) {
-    closeMenu();
-  }
 });
