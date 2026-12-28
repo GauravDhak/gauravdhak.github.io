@@ -1,354 +1,545 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Gaurav G. Dhak | Ph.D. Research Scholar, IIIT-Delhi</title>
+  <title>Gaurav G. Dhak | Ph.D. Research Scholar</title>
 
-  <meta name="description" content="Gaurav G. Dhak is a Ph.D. Research Scholar at IIIT-Delhi, working in AI hardware accelerators, FPGA and reconfigurable computing.">
-
-  <meta name="author" content="Gaurav G. Dhak">
-  <meta name="theme-color" content="#F7F5EF">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Gaurav G. Dhak | Ph.D. Research Scholar">
-  <meta property="og:description" content="Research in AI hardware accelerators, FPGA and reconfigurable computing.">
-  <meta property="og:url" content="https://gauravdhak.github.io/">
-
-  <link rel="canonical" href="https://gauravdhak.github.io/">
-
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23172B46'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='17' font-family='Georgia' fill='%23FFFFFF'%3EGD%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Academic website of Gaurav G. Dhak, Ph.D. Research Scholar at IIIT-Delhi, working on AI hardware accelerators and FPGA computing.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
-
   <script src="script.js" defer></script>
 </head>
 
 <body>
 
-  <a class="skip-link" href="#main">Skip to content</a>
-
   <!-- HEADER -->
-
   <header class="site-header">
     <div class="container header-inner">
 
-      <a class="brand" href="index.html">
-        Gaurav G. Dhak<span>.</span>
+      <a href="index.html" class="brand">
+        <span class="brand-mark">GD</span>
+        <span class="brand-name">Gaurav G. Dhak</span>
       </a>
 
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-navigation"
-        aria-label="Open navigation menu">
+      <button class="menu-toggle" id="menuToggle"
+              aria-label="Toggle navigation"
+              aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <nav id="primary-navigation" class="navigation" aria-label="Main navigation">
-
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="about.html">About</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="experience.html">Experience</a>
-        <a href="education.html">Education</a>
-        <a href="contact.html">Contact</a>
-
+      <nav class="navigation" id="navigation">
+        <a href="#about" class="nav-link active">About</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
+
     </div>
   </header>
 
 
-  <!-- MAIN CONTENT -->
+  <main>
 
-  <main id="main">
+    <!-- HERO / PROFILE -->
+    <section class="hero-section" id="about">
+      <div class="container hero-grid">
 
-    <div class="container main-container">
+        <div class="hero-content">
 
-      <!-- INTRODUCTION -->
+          <p class="eyebrow">
+            ACADEMIC WEBSITE
+          </p>
 
-      <section class="profile-section">
+          <h1>
+            Gaurav G.<br>
+            <span>Dhak</span>
+          </h1>
 
-        <aside class="profile-card">
+          <h2 class="hero-role">
+            Ph.D. Research Scholar
+          </h2>
 
-          <!-- Replace GD with your photograph when available -->
-          <!-- <img class="profile-photo" src="photo.jpg" alt="Gaurav G. Dhak"> -->
+          <p class="affiliation">
+            Department of Electronics and Communication Engineering<br>
+            Indraprastha Institute of Information Technology Delhi (IIIT-Delhi)
+          </p>
 
-          <div class="profile-placeholder" aria-label="Gaurav G. Dhak">
-            GD
+          <p class="hero-description">
+            I am a Ph.D. Research Scholar at IIIT-Delhi, working with
+            <a href="https://www.iiitd.ac.in/" target="_blank" rel="noopener">
+              Prof. Sumit J. Darak
+            </a>
+            in the Algorithms to Architecture (A2A) Lab.
+
+            My research interests lie in the design and implementation
+            of efficient AI hardware accelerators using FPGA-based
+            computing platforms.
+          </p>
+
+          <div class="hero-actions">
+            <a href="Gaurav_Dhak_CV.pdf" class="button button-primary" target="_blank">
+              View CV <span>↗</span>
+            </a>
+
+            <a href="#publications" class="button button-outline">
+              Publications
+            </a>
           </div>
 
-          <h1>Gaurav G. Dhak</h1>
+          <div class="social-links">
+            <a href="mailto:gauravd@iiitd.ac.in">Email</a>
+            <span>·</span>
+            <a href="https://github.com/gauravdhak" target="_blank" rel="noopener">GitHub</a>
+            <span>·</span>
+            <a href="https://www.linkedin.com/in/gauravdhak/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
 
-          <p class="profile-role">
-            Ph.D. Research Scholar
-          </p>
+        </div>
 
-          <p class="profile-affiliation">
-            Department of Electronics and Communication Engineering<br>
-            IIIT-Delhi, India
-          </p>
 
-          <div class="profile-divider"></div>
+        <!-- PROFILE CARD -->
+        <aside class="profile-panel">
 
-          <p class="profile-lab">
-            Algorithms to Architecture (A2A) Lab
-          </p>
+          <div class="profile-image">
+            <img src="photo.jpg"
+                 alt="Gaurav G. Dhak"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
 
-          <p class="supervisor">
-            Supervisor: Prof. Sumit J. Darak
-          </p>
+            <div class="profile-placeholder">
+              GD
+            </div>
+          </div>
 
-          <div class="profile-links">
+          <div class="profile-details">
+            <h3>Gaurav G. Dhak</h3>
+            <p>Ph.D. Research Scholar</p>
 
-            <a href="mailto:gauravd@iiitd.ac.in">
-              Email
+            <div class="profile-divider"></div>
+
+            <div class="detail-item">
+              <span class="detail-label">Institution</span>
+              <span class="detail-value">IIIT-Delhi, India</span>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label">Department</span>
+              <span class="detail-value">ECE</span>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label">Research Group</span>
+              <span class="detail-value">A2A Lab</span>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label">Supervisor</span>
+              <span class="detail-value">Prof. Sumit J. Darak</span>
+            </div>
+
+            <div class="profile-divider"></div>
+
+            <a href="https://www.iiitd.ac.in/" target="_blank" rel="noopener" class="institution-link">
+              Institutional Website ↗
             </a>
-
-            <a href="https://github.com/gauravdhak"
-               target="_blank"
-               rel="noopener noreferrer">
-              GitHub
-            </a>
-
-            <a href="https://www.linkedin.com/in/gauravdhak/"
-               target="_blank"
-               rel="noopener noreferrer">
-              LinkedIn
-            </a>
-
-            <!-- Add Gaurav_Dhak_CV.pdf to your website root directory -->
-            <a href="Gaurav_Dhak_CV.pdf" target="_blank" rel="noopener">
-              Download CV
-            </a>
-
           </div>
 
         </aside>
 
+      </div>
+    </section>
 
-        <!-- BIOGRAPHY -->
 
-        <div class="profile-content">
+    <!-- RESEARCH INTERESTS -->
+    <section class="section section-white" id="research">
+      <div class="container">
 
-          <p class="eyebrow">
-            ACADEMIC PROFILE
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">RESEARCH</p>
+            <h2>Research Interests</h2>
+          </div>
+
+          <p class="section-intro">
+            Exploring hardware-oriented approaches for efficient
+            and practical AI computing.
           </p>
-
-          <h2 class="main-headline">
-            AI Hardware Accelerators <span>|</span>
-            FPGA and Reconfigurable Computing
-          </h2>
-
-          <p>
-            I am a Ph.D. Research Scholar in the Department of Electronics and Communication Engineering at
-            <a href="https://iiitd.ac.in/" target="_blank" rel="noopener noreferrer">IIIT-Delhi</a>,
-            working under the supervision of
-            <a href="https://faculty.iiit.ac.in/~sumit/" target="_blank" rel="noopener noreferrer">Prof. Sumit J. Darak</a>
-            in the Algorithms to Architecture (A2A) Lab.
-          </p>
-
-          <p>
-            My research interests include AI hardware accelerators,
-            FPGA-based computing, and efficient AI architectures.
-            I am interested in exploring the mapping of AI algorithms
-            onto specialized and reconfigurable hardware architectures.
-          </p>
-
-          <p>
-            Previously, I worked as a Project Associate at the
-            National Institute of Technology Goa, where I worked on
-            FPGA-based deep learning acceleration and digital hardware implementation.
-          </p>
-
-
-          <!-- RESEARCH INTERESTS -->
-
-          <section class="content-section">
-
-            <h2 class="section-heading">
-              Research Interests
-            </h2>
-
-            <ul class="research-list">
-
-              <li>
-                <a href="research.html">
-                  AI Hardware Accelerators
-                </a>
-              </li>
-
-              <li>
-                <a href="research.html">
-                  FPGA and Reconfigurable Computing
-                </a>
-              </li>
-
-              <li>
-                <a href="research.html">
-                  Efficient AI Computing
-                </a>
-              </li>
-
-            </ul>
-
-          </section>
-
-
-          <!-- NEWS -->
-
-          <section class="content-section">
-
-            <h2 class="section-heading">
-              News
-            </h2>
-
-            <div class="news-item">
-
-              <span class="news-date">
-                December 2026
-              </span>
-
-              <p>
-                Joined IIIT-Delhi as a Ph.D. Research Scholar
-                in the Algorithms to Architecture (A2A) Lab.
-              </p>
-
-            </div>
-
-          </section>
-
-
-          <!-- PUBLICATION -->
-
-          <section class="content-section">
-
-            <h2 class="section-heading">
-              Selected Publication
-            </h2>
-
-            <div class="publication-item">
-
-              <p class="publication-title">
-                <strong>Gaurav G. Dhak</strong>, et al.
-                "Design and FPGA Implementation of a Quantized
-                Convolutional Neural Network Accelerator for
-                Rice Leaf Disease Classification."
-              </p>
-
-              <p class="publication-journal">
-                2027 IEEE 16th International Conference on
-                Communication Systems and Network Technologies
-                (CSNT 2027).
-              </p>
-
-              <a class="text-link" href="publications.html">
-                View Publications &rarr;
-              </a>
-
-            </div>
-
-          </section>
-
         </div>
 
-      </section>
+        <div class="research-grid">
 
-    </div>
+          <article class="research-card">
+            <span class="card-number">01</span>
+            <div class="research-icon">⌘</div>
+            <h3>AI Hardware Accelerators</h3>
+            <p>
+              Design and implementation of specialized hardware
+              architectures for accelerating artificial intelligence
+              and deep learning workloads.
+            </p>
+          </article>
+
+          <article class="research-card">
+            <span class="card-number">02</span>
+            <div class="research-icon">▦</div>
+            <h3>FPGA and Reconfigurable Computing</h3>
+            <p>
+              FPGA-based hardware design, architecture exploration
+              and implementation of computationally efficient
+              digital systems.
+            </p>
+          </article>
+
+          <article class="research-card">
+            <span class="card-number">03</span>
+            <div class="research-icon">◈</div>
+            <h3>Efficient AI Computing</h3>
+            <p>
+              Hardware-aware optimization and efficient computation
+              techniques for deploying AI models on resource-constrained
+              platforms.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- NEWS -->
+    <section class="section section-cream">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">UPDATES</p>
+            <h2>Recent News</h2>
+          </div>
+        </div>
+
+        <div class="news-list">
+
+          <article class="news-item">
+            <span class="news-date">December 2026</span>
+            <div>
+              <h3>Started Ph.D. at IIIT-Delhi</h3>
+              <p>
+                Joined the Department of Electronics and Communication
+                Engineering at IIIT-Delhi as a Ph.D. Research Scholar
+                under the supervision of Prof. Sumit J. Darak.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PUBLICATIONS -->
+    <section class="section section-white" id="publications">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">RESEARCH OUTPUT</p>
+            <h2>Selected Publication</h2>
+          </div>
+        </div>
+
+        <article class="publication-card">
+
+          <div class="publication-year">
+            2027
+          </div>
+
+          <div class="publication-content">
+
+            <span class="publication-type">
+              CONFERENCE PAPER
+            </span>
+
+            <h3>
+              Design and FPGA Implementation of a Quantized
+              Convolutional Neural Network Accelerator for
+              Rice Leaf Disease Classification
+            </h3>
+
+            <p class="publication-authors">
+              <strong>Gaurav G. Dhak</strong>, et al.
+            </p>
+
+            <p class="publication-venue">
+              2027 IEEE 16th International Conference on
+              Communication Systems and Network Technologies
+              (CSNT 2027).
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="section section-cream" id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TECHNICAL WORK</p>
+            <h2>Selected Projects</h2>
+          </div>
+
+          <p class="section-intro">
+            Selected work in FPGA design, digital systems
+            and hardware acceleration.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>01</span>
+              <span class="project-category">FPGA / AI</span>
+            </div>
+
+            <h3>FPGA-Based Deep Neural Network Accelerator</h3>
+
+            <p>
+              Implementation of a quantized neural network
+              accelerator on the Zynq UltraScale+ MPSoC platform.
+            </p>
+
+            <div class="project-tags">
+              <span>Verilog</span>
+              <span>Vitis HLS</span>
+              <span>Zynq</span>
+            </div>
+          </article>
+
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>02</span>
+              <span class="project-category">Digital Design</span>
+            </div>
+
+            <h3>Systolic Array Processor</h3>
+
+            <p>
+              FPGA-oriented systolic array processor design
+              incorporating approximate multiplier architectures.
+            </p>
+
+            <div class="project-tags">
+              <span>Verilog</span>
+              <span>FPGA</span>
+              <span>RTL</span>
+            </div>
+          </article>
+
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>03</span>
+              <span class="project-category">Cryptography</span>
+            </div>
+
+            <h3>AES-128 Encryption Core</h3>
+
+            <p>
+              RTL implementation of an AES-128 encryption
+              architecture using Verilog HDL.
+            </p>
+
+            <div class="project-tags">
+              <span>Verilog</span>
+              <span>AES-128</span>
+              <span>RTL</span>
+            </div>
+          </article>
+
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>04</span>
+              <span class="project-category">Computer Systems</span>
+            </div>
+
+            <h3>Two-Bit Branch Predictor</h3>
+
+            <p>
+              Design and implementation of a two-bit
+              dynamic branch prediction unit.
+            </p>
+
+            <div class="project-tags">
+              <span>Verilog</span>
+              <span>Digital Design</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- EXPERIENCE -->
+    <section class="section section-white" id="experience">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">BACKGROUND</p>
+            <h2>Academic Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">December 2026 – Present</span>
+              <h3>Ph.D. Research Scholar</h3>
+              <p class="timeline-institution">
+                Department of Electronics and Communication Engineering
+                · IIIT-Delhi
+              </p>
+              <p>
+                Research under Prof. Sumit J. Darak in the
+                Algorithms to Architecture (A2A) Lab.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Previous Position</span>
+              <h3>Project Associate</h3>
+              <p class="timeline-institution">
+                Department of Electrical and Electronics Engineering
+                · NIT Goa
+              </p>
+              <p>
+                Research and development work involving FPGA-based
+                hardware acceleration and deep learning systems.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- EDUCATION -->
+    <section class="section section-cream" id="education">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+          </div>
+        </div>
+
+        <article class="education-card">
+          <div class="education-year">2021 – 2025</div>
+
+          <div>
+            <h3>Bachelor of Technology</h3>
+            <p class="education-subtitle">
+              Electronics System Engineering
+            </p>
+            <p>
+              National Institute of Electronics and Information
+              Technology (NIELIT), Aurangabad
+            </p>
+            <span class="education-grade">CGPA: 7.82 / 10</span>
+          </div>
+        </article>
+
+        <div class="certification-block">
+          <h3>Selected Training and Certifications</h3>
+
+          <ul class="certification-list">
+            <li>
+              Samsung Fellowship – Integrated System and VLSI Design
+              Programme, IISc (2025)
+            </li>
+            <li>
+              VLSI Design Flow: RTL to GDSII, IIIT-Delhi (2024)
+            </li>
+            <li>
+              VLSI for Beginners and O-Level Chip Design,
+              NIELIT Calicut (2024)
+            </li>
+            <li>
+              Machine Learning Foundations, Udacity / AWS (2022)
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Contact</h2>
+          <p>
+            For academic discussions, research collaboration
+            and professional enquiries, feel free to contact me.
+          </p>
+        </div>
+
+        <div class="contact-details">
+          <a href="mailto:gauravd@iiitd.ac.in">
+            gauravd@iiitd.ac.in
+          </a>
+
+          <a href="https://github.com/gauravdhak" target="_blank" rel="noopener">
+            GitHub ↗
+          </a>
+
+          <a href="https://www.linkedin.com/in/gauravdhak/" target="_blank" rel="noopener">
+            LinkedIn ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
 
   </main>
 
 
   <!-- FOOTER -->
-
   <footer class="site-footer">
-
     <div class="container footer-inner">
-
-      <div class="footer-main">
-
-        <div class="footer-identity">
-
-          <a class="footer-brand" href="index.html">
-            Gaurav G. Dhak<span>.</span>
-          </a>
-
-          <p>
-            Ph.D. Research Scholar<br>
-            Department of Electronics and Communication Engineering<br>
-            IIIT-Delhi, India
-          </p>
-
-          <p class="footer-lab">
-            Algorithms to Architecture (A2A) Lab
-          </p>
-
-        </div>
-
-
-        <div class="footer-contact">
-
-          <h2>Connect</h2>
-
-          <a href="mailto:gauravd@iiitd.ac.in">
-            gauravd@iiitd.ac.in
-          </a>
-
-          <a href="https://github.com/gauravdhak"
-             target="_blank"
-             rel="noopener noreferrer">
-            GitHub
-          </a>
-
-          <a href="https://www.linkedin.com/in/gauravdhak/"
-             target="_blank"
-             rel="noopener noreferrer">
-            LinkedIn
-          </a>
-
-        </div>
-
-
-        <div class="footer-navigation">
-
-          <h2>Explore</h2>
-
-          <a href="about.html">About</a>
-          <a href="research.html">Research</a>
-          <a href="publications.html">Publications</a>
-          <a href="projects.html">Projects</a>
-          <a href="contact.html">Contact</a>
-
-        </div>
-
-      </div>
-
-
-      <div class="footer-bottom">
-
-        <p>
-          © 2026 Gaurav G. Dhak. All rights reserved.
-        </p>
-
-        <a href="#main">
-          Back to top ↑
-        </a>
-
-      </div>
-
+      <p>© 2026 Gaurav G. Dhak</p>
+      <p>Ph.D. Research Scholar · IIIT-Delhi</p>
     </div>
-
   </footer>
 
 </body>
